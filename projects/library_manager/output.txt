@@ -1,0 +1,11 @@
+/airtribe/backend-python/projects/librpython3 main.py
+Alice borrowed: Book - Python 101 by A. Rao (ID: 1)
+Sorry Bob, You can not borrow: Item is not available
+Bob borrowed: Magazine - National Geographic (Issue: 10) (ID: 2)
+Sorry Bob, You have reached the maximum number of items you can borrow is 1
+Sorry Alice, Sorry Alice, You have not borrowed this item: Magazine - National Geographic (Issue: 10) (ID: 2) - National Geographic
+Book - Python 101 by A. Rao (ID: 1) -> late fee for 3 days: Rs. 6.0
+Magazine - National Geographic (Issue: 10) (ID: 2) -> late fee for 3 days: Rs. 3.0
+DVD - The Matrix (120 min) (ID: 3) -> late fee for 3 days: Rs. 15.0
+
+Total items created: 3
